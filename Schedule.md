@@ -1,7 +1,7 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 |-----------|-------|-------------|---|
-| Sprint 1   | ❌ |        |   |
+| Sprint 1   | ❌ |        | [creating a wiki](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/1 ) |
 | Sprint 2   |  |        |   |
 | Sprint 3   |  |         |   |
 
