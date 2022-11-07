@@ -60,12 +60,15 @@ Application code for the accelerometer module will be hosted in a repository at
 
 # Team Project members:
 
-* Tejaswini Lakshmi Narayan - Embedded Firmware Engineer - 
-* Pranav - Embedded Firmware Engineer - 
+* Tejaswini Lakshmi Narayan - Embedded Firmware Engineer - tela4318@colorado.edu
+* Pranav Bharadwaj - Embedded Firmware Engineer - prbh1731@colorado.edu
 * Ganesh KM - Embedded Firmware Engineer - gaka6506@colorado.edu
 
 # Group Overview
+* Tejaswini Lakshminarayan - GPIO Device driver, Buildroot
+* Pranav Bharadwaj - Accelerometer sensor, Socket Programming
+* Ganesh KM - GPS sensor, UART driver
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
 
