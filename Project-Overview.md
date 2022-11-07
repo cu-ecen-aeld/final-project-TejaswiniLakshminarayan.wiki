@@ -3,14 +3,14 @@
 # Overview
 
 ## Motivation:
-There are over 5 million car accidents in the U.S. each year according to a survey conducted by National Highway Traffic Safety Administration. During these incidents, Emergency medical service response time is significant in saving lives of the people. They are in need of accurate information of the accidents such as location and other information to provide medical services. Our project aims at identifying car crashes with the help of an onboard accelerometer sensor and providing location services using the GPS sensor to the Emergency medical unit. This transcends to the fact that as soon as the system detects the car crash. Information can be sent to the nearest response unit. This will eventually reduce the response time.
+There are over 5 million car accidents in the U.S. each year according to a survey conducted by National Highway Traffic Safety Administration. During these incidents, Emergency medical service response time is significant in saving lives of the people. They are in need of accurate information of the accidents such as location and other information to provide medical services. Our project aims at identifying car crashes with the help of an onboard accelerometer sensor and providing location services using the GPS sensor to the Emergency services. This transcends to the fact that the sooner the system detects a car crash, information can be sent to the nearest response unit, which will lead to reduced response time.
 
 ## Project Goals: 
 
 * Build a custom Buildroot image for the Beaglebone black.
-* Write a custom UART driver and configure the GPS sensor.
+* Write a custom UART driver to communicate and configure the GPS sensor.
 * Configure the accelerometer sensor and write an application to detect the crash (Sudden deceleration)
-* Design and Implement WebClient socket communication to send information about the crash to the servers such as Thingspeak.We will update you if we plan to use a different server.
+* Design and implement WebClient socket communication to send information about the crash to servers such as Thingspeak. We will update you if we plan to use a different server.
 
 ## Stretch Goals:
 
