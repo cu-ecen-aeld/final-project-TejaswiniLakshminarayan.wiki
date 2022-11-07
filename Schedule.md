@@ -1,7 +1,7 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 |-----------|-------|-------------|---|
-| Sprint 1   | ❌ | Tejaswini Lakshminarayan|   |
+| Sprint 1   | ❌ | Tejaswini Lakshminarayan|  [Buildroot bringup](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/2) |
 | Sprint 1   | ❌ | Pranav Bharadwaj        |   |
 | Sprint 1   | ❌ | Ganesh K M              |   |
 | Sprint 2   | ❌ |   Tejaswini Lakshminarayan     |   |
