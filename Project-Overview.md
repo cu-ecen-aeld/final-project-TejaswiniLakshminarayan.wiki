@@ -67,9 +67,15 @@ Application code for the accelerometer module will be hosted in a repository at:
 * Ganesh KM - Embedded Firmware Engineer - gaka6506@colorado.edu
 
 # Group Overview
-* Tejaswini Lakshminarayan - GPIO Device driver, Buildroot
-* Pranav Bharadwaj - Accelerometer sensor, Socket Programming
-* Ganesh KM - GPS sensor, UART driver
+* Tejaswini Lakshminarayan 
+    1. Custom GPIO Device driver development
+    2. Buildroot configuration for beagle bone black
+* Pranav Bharadwaj
+    1. Accelerometer sensor data acquisition
+    2. Web Client-Server Socket Programming and Integration with code base
+* Ganesh KM
+    1. GPS sensor data acquisition
+    2. Custom UART driver development
 
 # Schedule Page
 Refer [Schedule](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/wiki/Schedule)
