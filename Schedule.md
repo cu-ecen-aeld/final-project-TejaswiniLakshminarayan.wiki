@@ -1,9 +1,15 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 |-----------|-------|-------------|---|
-| Sprint 1   | ❌ |        | [creating a wiki](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/1 ) |
-| Sprint 2   |  |        |   |
-| Sprint 3   |  |         |   |
+| Sprint 1   | ❌ |   Tejaswini Lakshminarayan     |  |
+| Sprint 1   | ❌ |     Pranav Bharadwaj   |   |
+| Sprint 1   | ❌|   Ganesh K M      |   |
+| Sprint 2   | ❌ |   Tejaswini Lakshminarayan     |   |
+| Sprint 2   | ❌|    Pranav Bharadwaj     |   |
+| Sprint 2   | ❌ |  Ganesh K M       |   |
+| Sprint 3   | ❌ |   Tejaswini Lakshminarayan      |   |
+| Sprint 3   | ❌ |    Pranav Bharadwaj     |   |
+| Sprint 3   | ❌ |  Ganesh K M        |   |
 
 # Status Icons
 Please use these status icons for the status column:
