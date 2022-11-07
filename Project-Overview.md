@@ -7,14 +7,15 @@ There are over 5 million car accidents in the U.S. each year according to a surv
 
 ## Project Goals: 
 
-* Build a custom Buildroot image for the Beaglebone black.
-* Write a custom UART driver to communicate and configure the GPS sensor.
-* Configure the accelerometer sensor and write an application to detect the crash (Sudden deceleration)
-* Design and implement WebClient socket communication to send information about the crash to servers such as Thingspeak. We will update you if we plan to use a different server.
+* Build a custom Buildroot image for the Beaglebone black
+* Write a custom UART driver to communicate and configure the GPS sensor
+* Configure the accelerometer sensor by using I2C
+* Write a user space application to detect the crash(Sudden deceleration)
+* Design and implement WebClient socket communication to send information(location) about the crash to servers such as Thingspeak (We will update you if we plan to use a different server)
 
 ## Stretch Goals:
 
-* Implement I2C driver.
+* Implement custom I2C driver.
 * Create SOS Alerts to the emergency contact number.
 
 ## Block Diagram:
@@ -48,15 +49,16 @@ This project will be using Buildroot for building the linux kernel and image req
 * Build WebClient with server Thingspeak
 
 # Shared Material
- Will be updated
+Beagle Bone Hardware Support: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support
+(We will update this as we progress)
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at: 
+Buildroot Repository will be hosted at: [Tejaswini's github link](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan)
 
-Application code for GPS module will be hosted in a repository at 
+Application code for GPS module will be hosted in a repository at: [Ganesh's github link](https://github.com/cu-ecen-aeld/final-project-Ganeshkm10)
 
-Application code for the accelerometer module will be hosted in a repository at 
+Application code for the accelerometer module will be hosted in a repository at: [Pranav's github link](https://github.com/cu-ecen-aeld/final-project-prvbharadwaj1731)
 
 # Team Project members:
 
