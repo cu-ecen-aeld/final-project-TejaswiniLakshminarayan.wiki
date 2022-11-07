@@ -70,5 +70,4 @@ Application code for the accelerometer module will be hosted in a repository at
 * Ganesh KM - GPS sensor, UART driver
 
 # Schedule Page
-
-
+Refer [Schedule](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/wiki/Schedule)
