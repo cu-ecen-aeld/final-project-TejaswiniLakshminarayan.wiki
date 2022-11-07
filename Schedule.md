@@ -1,11 +1,11 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 |-----------|-------|-------------|---|
-| Sprint 1   | ❌ |   Tejaswini Lakshminarayan     |  |
-| Sprint 1   | ❌ |     Pranav Bharadwaj   |   |
-| Sprint 1   | ❌|   Ganesh K M      |   |
+| Sprint 1   | ❌ | Tejaswini Lakshminarayan|   |
+| Sprint 1   | ❌ | Pranav Bharadwaj        |   |
+| Sprint 1   | ❌ | Ganesh K M              |   |
 | Sprint 2   | ❌ |   Tejaswini Lakshminarayan     |   |
-| Sprint 2   | ❌|    Pranav Bharadwaj     |   |
+| Sprint 2   | ❌ |    Pranav Bharadwaj     |   |
 | Sprint 2   | ❌ |  Ganesh K M       |   |
 | Sprint 3   | ❌ |   Tejaswini Lakshminarayan      |   |
 | Sprint 3   | ❌ |    Pranav Bharadwaj     |   |
