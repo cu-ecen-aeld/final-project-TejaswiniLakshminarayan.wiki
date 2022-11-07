@@ -34,14 +34,16 @@ Refer to details about the beaglebone here:
 
 
 # Open Source Projects Used
-This project will be using Buildroot for building the linux kernel and image required for the beaglebone black.
+This project will be using Buildroot for building the linux kernel and image required for the beaglebone black. Links to a few resources are here:
+ 1. [Linux source code tree](https://github.com/torvalds/linux)
+ 2. [Beaglebone black buildroot setup](https://github.com/mofangju/buildroot-beaglebone)
 
 
 # Previously Discussed Content
 
  1. Device Driver development - Lectures, Assignment (7-9), Linux Device Drivers, 3rd Edition, Jonathan Corbet, Alessandro Rubini.
  2. Socket programming - Lectures, Assignment (4-9), Linux System Programming, 2nd Edition, Robert love
- 3. Building Linux kernel and image with buildroot - Lectures, Assignment 5,7, 8
+ 3. Building Linux kernel and image with buildroot - Lectures, Assignment 4,5,7,8
 
 # New Content
 * Buildroot build for Beaglebone black
