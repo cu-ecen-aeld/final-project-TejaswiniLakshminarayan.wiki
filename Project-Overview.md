@@ -23,7 +23,7 @@ There are over 5 million car accidents in the U.S. each year according to a surv
 
 
 # Target Build System
-The Target Build system is Buildroot. refer here
+The Target Build system is Buildroot. [Refer here](https://buildroot.org/).
 
 # Hardware Platform
 We are using a single Beaglebone black for this project. This is provided by the e-store in the ECEN department. 
