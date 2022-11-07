@@ -21,6 +21,7 @@ There are over 5 million car accidents in the U.S. each year according to a surv
 ## Block Diagram:
 
 
+![AESD project block diagram](https://user-images.githubusercontent.com/95208934/200205726-84c66afd-d5e4-40d9-b98c-288a7caedb4d.png)
 
 
 # Target Build System
