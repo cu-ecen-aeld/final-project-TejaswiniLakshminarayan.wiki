@@ -1,5 +1,5 @@
 
-# Crash Detection System
+# Crash Detection and Notification System
 # Overview
 
 ## Motivation:
