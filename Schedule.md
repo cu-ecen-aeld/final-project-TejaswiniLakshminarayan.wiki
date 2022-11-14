@@ -4,12 +4,12 @@
 | Sprint 1   | ❌ | Tejaswini Lakshminarayan|  [Buildroot bringup](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/2) |
 | Sprint 1   | ✅ | Pranav Bharadwaj        | [Accelerometer acquisition and driver development ](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/3)  |
 | Sprint 1   | 🔴 | Ganesh K M              |  [GPS sensor data and preliminary driver development](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/4) |
-| Sprint 2   | ❌ |   Tejaswini Lakshminarayan     |   |
-| Sprint 2   | ❌ |    Pranav Bharadwaj     |   |
-| Sprint 2   | ❌ |  Ganesh K M       |   |
-| Sprint 3   | ❌ |   Tejaswini Lakshminarayan      |   |
-| Sprint 3   | ❌ |    Pranav Bharadwaj     |   |
-| Sprint 3   | ❌ |  Ganesh K M        |   |
+| Sprint 2   | ❌ |   Tejaswini Lakshminarayan     | [Buildroot image on Beaglebone Black](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/11)  |
+| Sprint 2   | ❌ |    Ganesh K M     | [GPS library integration](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/9)  |
+| Sprint 2   | ❌ |  Ganesh K M       | [GPS sensor config in userspace](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/7)  |
+| Sprint 3   | ❌ |   Tejaswini Lakshminarayan      | [Script to add userspace application to image](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/10)  |
+| Sprint 3   | ❌ |    Pranav Bharadwaj     | [Detect crash from raw sensor data](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/6)  |
+| Sprint 3   | ❌ |  Ganesh K M        |  [Analysis of available GPS libraries](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/8) |
 
 # Status Icons
 Please use these status icons for the status column:
