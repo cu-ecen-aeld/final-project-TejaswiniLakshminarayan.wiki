@@ -3,7 +3,7 @@
 |-----------|-------|-------------|---|
 | Sprint 1   | ❌ | Tejaswini Lakshminarayan|  [Buildroot bringup](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/2) |
 | Sprint 1   | ✅ | Pranav Bharadwaj        | [Accelerometer acquisition and driver development ](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/3)  |
-| Sprint 1   | 🔴 | Ganesh K M              |  [GPS sensor data and preliminary driver development](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/4) |
+| Sprint 1   | ✅  | Ganesh K M              |  [GPS sensor data and preliminary driver development](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/4) |
 | Sprint 2   | ❌ |   Tejaswini Lakshminarayan     | [Buildroot image on Beaglebone Black](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/11)  |
 | Sprint 2   | ❌ |    Ganesh K M     | [GPS library integration](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/9)  |
 | Sprint 2   | ❌ |  Ganesh K M       | [GPS sensor config in userspace](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/7)  |
