@@ -10,7 +10,7 @@
 | Sprint 2   | ➕ |   Tejaswini Lakshminarayan      | [Script to add userspace application to image](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/10)  |
 | Sprint 2   | ❌ |    Pranav Bharadwaj     | [Detect crash from raw sensor data](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/6)  |
 | Sprint 2   | ✅ |  Ganesh K M        |  [Analysis of available GPS libraries](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/8) |
-| Sprint 3   | ❌ |  Ganesh K M        |  [SP3: Analysis and Design of Custom UART driver with the reference](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/13) |
+| Sprint 3   | ❌ |  Ganesh K M        |  [Analysis and Design of Custom UART driver with the reference](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/13) |
 | Sprint 3   | ➕ |  Ganesh K M        |  [GPS Library and User space code testing on Buildroot Image](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/12) |
 
 
