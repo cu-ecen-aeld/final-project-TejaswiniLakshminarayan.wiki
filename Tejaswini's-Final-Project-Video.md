@@ -11,7 +11,7 @@ The video demonstrates:
    * Beaglebone Black Hardware bring-up with Buildroot
    * Enabling SSH access with static IP
    * Applying UART patch to enable UART1, UART4 and UART5 for custom driver implementation
-   * Scripts to compile the user space accelerometer and GPS programs and install the executrable on Beaglebone Black
+   * Scripts to compile the user space accelerometer and GPS programs and install the executable on Beaglebone Black
    * Scripts to load and unload UART driver module
    * Enabling internet access on Beaglebone to communicate with _ThingSpeak_ over socket
    * Socket programming to send the crash data to _ThingSpeak_ and notification system
