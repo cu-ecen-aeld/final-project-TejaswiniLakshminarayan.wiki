@@ -13,14 +13,14 @@ The video demonstrates:
    * Applying UART patch, scripts to compile the user space accelerometer and GPS programs on Beaglebone Black
    * Scripts to load and unload driver module
    * Enabling internet access on Beaglebone to communicate with ThingSpeak over socket
-   * Socket programming to send the crash data to ThingSpeak and notification system
+   * Socket programming to send the crash data to _ThingSpeak_ and notification system
 * Complete Project Demo
 
 ## Challenges
 The challenging tasks when implementing this project were:
 * The custom UART patch was not compatible with the latest buildroot version. It required me to migrate to the older buildroot version
 * Integrating each of the user space program to compile and execute on beagle bone required me to learn about compiler flags
-* Socket programming to send the data to ThingSpeak Cloud server using C 
+* Socket programming to send the data to _ThingSpeak_ Cloud server using C 
 
 ## Lessons Learned
 The most important topics I learned from this project were:
