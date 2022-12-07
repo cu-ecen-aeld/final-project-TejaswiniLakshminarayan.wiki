@@ -3,7 +3,7 @@
 This page provides an overview of Tejaswini Lakshminarayan's contribution to the AESD Final Project Crash Detection and Notification system
 
 # Video Outline
-See 
+[Project Demo]()
 
 The video demonstrates:
 * Overview of the project
@@ -14,7 +14,7 @@ The video demonstrates:
    * Scripts to load and unload driver module
    * Enabling internet access on Beaglebone to communicate with ThingSpeak over socket
    * Socket programming to send the crash data to ThingSpeak and notification system
-* [Complete Project Demo]()
+* Complete Project Demo
 
 ## Challenges
 My most difficult challenge when implementing this project were:
