@@ -17,9 +17,9 @@ The video demonstrates:
 * Complete Project Demo
 
 ## Challenges
-My most difficult challenge when implementing this project were:
-* The custom UART patch was not compatible with the latest buildroot version. It required me to migrate to the older buildroot version.
-* Integrating each of the user space program to compile and execute on beagle bone required me to learn about compiler flags.
+The challenging tasks when implementing this project were:
+* The custom UART patch was not compatible with the latest buildroot version. It required me to migrate to the older buildroot version
+* Integrating each of the user space program to compile and execute on beagle bone required me to learn about compiler flags
 * Socket programming to send the data to ThingSpeak Cloud server using C 
 
 ## Lessons Learned
