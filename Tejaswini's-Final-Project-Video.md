@@ -10,8 +10,8 @@ The video demonstrates:
 * My Contributions
    * Beaglebone Black Hardware bring-up with Buildroot
    * Enabling SSH access with static IP
-   * Applying UART patch to enable UART1, UART4 and UART5 for custom driver implementation, scripts to compile the user space accelerometer and GPS 
-     programs on Beaglebone Black
+   * Applying UART patch to enable UART1, UART4 and UART5 for custom driver implementation
+   * Scripts to compile the user space accelerometer and GPS programs and install the executrable on Beaglebone Black
    * Scripts to load and unload UART driver module
    * Enabling internet access on Beaglebone to communicate with _ThingSpeak_ over socket
    * Socket programming to send the crash data to _ThingSpeak_ and notification system
@@ -25,7 +25,8 @@ The challenging tasks when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Beaglebone Black hardware bringup, setting up cross-compiler, SSH access, scripts to bring in user space code to kernel image, scripts to load driver modules, establishing connection with cloud and sending data to cloud using RESTful API
+* Beaglebone Black hardware bringup, setting up cross-compiler, SSH access, scripts to bring in user space code to kernel image, scripts to load driver 
+  modules, establishing connection with cloud and sending data to cloud using RESTful API
 * The `-static` option during compiling links a program statically, it does not require a dependency on dynamic libraries at runtime in order to run
 * The `-lm` option during compiling is required when using `math.h`. This is because `math.h` has implementations in libm.so as opposed to `stdio.h` and `stdlib.h` having implementation in `libc.so`. The split in `libc.so` and `libm.so` requires this additional flag
 
