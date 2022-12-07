@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of Ganesh KM's contribution to the AESD Final Project Crash Detection and Notification system
+This page provides an overview of Tejaswini Lakshminarayan's contribution to the AESD Final Project Crash Detection and Notification system
 
 # Video Outline
 See 
