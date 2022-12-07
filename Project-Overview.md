@@ -3,7 +3,7 @@
 # Overview
 
 ## Motivation:
-There are over 5 million car accidents in the U.S. each year according to a survey conducted by National Highway Traffic Safety Administration. During these incidents, Emergency medical service response time is significant in saving lives of the people. They are in need of accurate information of the accidents such as location and other information to provide medical services. Our project aims at identifying car crashes with the help of an onboard accelerometer sensor and providing location services using the GPS sensor to the Emergency services. This transcends to the fact that the sooner the system detects a car crash, information can be sent to the nearest response unit, which will lead to reduced response time.
+There are over 5 million car accidents in the U.S. each year according to a survey conducted by National Highway Traffic Safety Administration. During these incidents, Emergency medical service response time is significant in saving the lives of the people. They are in need of accurate information about the accidents such as location and other information to provide medical services. Our project aims at identifying car crashes with the help of an onboard accelerometer sensor and providing location services using the GPS sensor to the Emergency services. This transcends the fact that the sooner the system detects a car crash, the information can be sent to the nearest response unit, which will lead to reduced response time.
 
 ## Project Goals: 
 
@@ -16,7 +16,7 @@ There are over 5 million car accidents in the U.S. each year according to a surv
 ## Stretch Goals:
 
 * Implement custom I2C driver.
-* Create SOS Alerts to the emergency contact number.
+* Create SOS Alerts to the Specific Email - COMPLETED
 
 ## Block Diagram:
 
@@ -30,6 +30,7 @@ The Target Build system is Buildroot. [Refer here](https://buildroot.org/).
 # Hardware Platform
 We are using a single Beaglebone black for this project. This is provided by the e-store in the ECEN department. 
 Refer to details about the beaglebone here: 
+[Beaglebone link](https://github.com/beagleboard/beaglebone-black)
 
 
 
@@ -53,13 +54,13 @@ This project will be using Buildroot for building the linux kernel and image req
 
 # Shared Material
 Beagle Bone Hardware Support: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beagle-Bone-Black-Devicetree-Hardware-Support
-(We will update this as we progress)
+
 
 # Source Code Organization
 
 Buildroot Repository will be hosted at: [Tejaswini's github link](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan)
 
-Application code for GPS module will be hosted in a repository at: [Ganesh's github link](https://github.com/cu-ecen-aeld/final-project-Ganeshkm10)
+Application code for the GPS module and UART device driver will be hosted in a repository at: [Ganesh's github link](https://github.com/cu-ecen-aeld/final-project-Ganeshkm10)
 
 Application code for the accelerometer module will be hosted in a repository at: [Pranav's github link](https://github.com/cu-ecen-aeld/final-project-prvbharadwaj1731)
 
@@ -71,11 +72,11 @@ Application code for the accelerometer module will be hosted in a repository at:
 
 # Group Overview
 * Tejaswini Lakshminarayan 
-    1. Custom GPIO Device driver development
+    1. Web Client-Server Socket Programming and configuration with ThingSpeak server.
     2. Buildroot configuration for beagle bone black
 * Pranav Bharadwaj
     1. Accelerometer sensor data acquisition
-    2. Web Client-Server Socket Programming and Integration with code base
+    2. Web Client-Server Socket Programming and Integration of both GPS and Accelerometer
 * Ganesh KM
     1. GPS sensor data acquisition
     2. Custom UART driver development
