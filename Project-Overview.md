@@ -38,6 +38,7 @@ Refer to details about the beaglebone here:
 This project will be using Buildroot for building the linux kernel and image required for the beaglebone black. Links to a few resources are here:
  1. [Linux source code tree](https://github.com/torvalds/linux)
  2. [Beaglebone black buildroot setup](https://github.com/mofangju/buildroot-beaglebone)
+ 3. [ThingSpeak C API reference](https://github.com/phfbertoleti/ThingSpeakC)
 
 
 # Previously Discussed Content
