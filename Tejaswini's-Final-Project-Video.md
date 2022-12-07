@@ -21,7 +21,7 @@ The video demonstrates:
 The challenging tasks when implementing this project were:
 * The custom UART patch was not compatible with the latest buildroot version. It required me to migrate to the older buildroot version
 * Integrating each of the user space program to compile and execute on beagle bone required me to learn about compiler flags
-* Socket programming to send the data to _ThingSpeak_ Cloud server using C 
+* Socket programming to send the data to _ThingSpeak_ Cloud server using C. I was facing issues while connecting to the ThingSpeak IP 184.106.153. This issue was resolved by making the router as the gateway. 
 
 ## Lessons Learned
 The most important topics I learned from this project were:
