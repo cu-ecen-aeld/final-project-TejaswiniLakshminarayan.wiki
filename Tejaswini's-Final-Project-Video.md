@@ -26,7 +26,7 @@ The challenging tasks when implementing this project were:
 The most important topics I learned from this project were:
 * Beaglebone Black hardware bringup, setting up cross-compiler, SSH access, scripts to bring in user space code to kernel image, scripts to load driver modules, establishing connection with cloud and sending data to cloud
 * The `-static` option during compiling links a program statically, it does not require a dependency on dynamic libraries at runtime in order to run.
-* The `-lm` option during compiling is required when using math.h. This is because math.h has implementations in libm.so as opposed to stdio.h and stdlib.h having implementation in libc.so. The split in libc.so and libm.so requires this additional flag
+* The `-lm` option during compiling is required when using `math.h`. This is because `math.h` has implementations in libm.so as opposed to `stdio.h` and `stdlib.h` having implementation in `libc.so`. The split in `libc.so` and `libm.so` requires this additional flag
 
 
 
