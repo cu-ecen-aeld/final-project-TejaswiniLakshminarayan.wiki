@@ -12,7 +12,7 @@ The video demonstrates:
    * Enabling SSH access with static IP
    * Applying UART patch, scripts to compile the user space accelerometer and GPS programs on Beaglebone Black
    * Scripts to load and unload driver module
-   * Enabling internet access on Beaglebone to communicate with ThingSpeak over socket
+   * Enabling internet access on Beaglebone to communicate with _ThingSpeak_ over socket
    * Socket programming to send the crash data to _ThingSpeak_ and notification system
 * Complete Project Demo
 
