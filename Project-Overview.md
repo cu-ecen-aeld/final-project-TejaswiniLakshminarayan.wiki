@@ -64,6 +64,8 @@ Application code for the GPS module and UART device driver will be hosted in a r
 
 Application code for the accelerometer module will be hosted in a repository at: [Pranav's github link](https://github.com/cu-ecen-aeld/final-project-prvbharadwaj1731)
 
+ThingSpeak channel and crash data will be hosted here: [ThingSpeak Channel Link](https://thingspeak.com/channels/1969288/private_show)
+
 # Team Project members:
 
 * Tejaswini Lakshmi Narayan - Embedded Firmware Engineer - tela4318@colorado.edu
