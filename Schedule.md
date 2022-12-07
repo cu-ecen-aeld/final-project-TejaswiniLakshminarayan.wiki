@@ -16,6 +16,7 @@
 | Sprint 3   | ✅ |    Pranav Bharadwaj     | [Integration of I2C Accel data and GPS data](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/14)  |
 | Sprint 3 | ✅ | Tejaswini Lakshminarayan | [Script to update GPS application into kernel space](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/15)
 | Sprint 3 | ✅ | Tejaswini Lakshminarayan | [Loading and unloading of the custom UART driver module](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/17)
+| Sprint 3 | ✅ | Tejaswini Lakshminarayan and Pranav Bharadwaj | [Developing ThingSpeak RESTful API C code and integrating with main application](https://github.com/cu-ecen-aeld/final-project-TejaswiniLakshminarayan/issues/18)
 
 
 # Status Icons
