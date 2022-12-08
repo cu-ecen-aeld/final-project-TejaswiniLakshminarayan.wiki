@@ -3,7 +3,7 @@
 This page provides an overview of [Tejaswini Lakshminarayan](https://github.com/TejaswiniLakshminarayan)'s contribution to the AESD Final Project Crash Detection and Notification system
 
 # Video Outline
-[Project Demo]()
+[Project Demo](https://youtu.be/_wqbY-68VWY)
 
 The video demonstrates:
 * Overview of the project
